@@ -4,6 +4,7 @@
 
 - python 3.14
 - poetry
+- linux z polskim locale dostępnym
 
 ## Instalacja:
 
